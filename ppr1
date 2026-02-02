@@ -1,0 +1,17 @@
+nama = input("masukkan nama anda:")
+umur = input("masukkan umur anda:")
+kelas = input("masukkan kelas anda:")
+sekolah = input("masukkan sekolah anda:")
+
+print("=== Form Biodata Siswa ===")
+print("Nama:", nama)
+print("umur:", umur)
+print("kelas:", kelas)
+print("sekolah", sekolah)
+
+
+print("=== Biodata Siswa ===")
+print("Nama:", nama)
+print("umur:", umur)
+print("kelas:", kelas)
+print("sekolah", sekolah)
